@@ -37,8 +37,12 @@ El programa muestra la información de las computadoras y mensajes que indican s
 
 Evidencias del funcionamiento
 
-A continuación, se presentan capturas de pantalla que muestran el funcionamiento del programa.
+A continuación, se presentan cuatro capturas de pantalla que muestran el funcionamiento del programa y las diferentes operaciones que permite realizar.
 
-Captura 1: Registro y visualización de computadoras.
+Captura 1: Registro de las computadoras mediante el ingreso de sus datos, como código, marca y memoria RAM.
 
-Captura 2: Operaciones de asignación, liberación o reparación de equipos.
+Captura 2: Visualización de las computadoras registradas y de su información.
+
+Captura 3: Ejecución de las operaciones de asignación y liberación de computadoras.
+
+Captura 4: Ejecución de las operaciones de reporte de daños y reparación de los equipos.
