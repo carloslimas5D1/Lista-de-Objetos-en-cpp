@@ -40,9 +40,13 @@ Evidencias del funcionamiento
 A continuación, se presentan cuatro capturas de pantalla que muestran el funcionamiento del programa y las diferentes operaciones que permite realizar.
 
 Captura 1: Registro de las computadoras mediante el ingreso de sus datos, como código, marca y memoria RAM.
+![Captura 1](captura1.png)
 
 Captura 2: Visualización de las computadoras registradas y de su información.
+![Captura 2](captura2.png)
 
-Captura 3: Ejecución de las operaciones de asignación y liberación de computadoras.
+Captura 3: Visualización de las computadoras registradas y de su información tambien el menu.
+![Captura 3](captura3.png)
 
 Captura 4: Ejecución de las operaciones de reporte de daños y reparación de los equipos.
+![Captura 4](captura4.png)
